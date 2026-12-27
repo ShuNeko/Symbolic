@@ -2,18 +2,11 @@
   "volks": {
     "Lecon_1_Structure_atomique_l": {
       "characters": {
-    "acides_l":{
+    "random":{
        "characters": {
-         "HO_3O⁺ Cl⁻":["chlorhydrique"],
-         "HO_3O⁺ NO_3⁻":["nitrique"],
-         "HO_3O⁺ HSO_4⁻":["sulfurique"]
+         "empty":["empty"],
+         "empty":["empty"],
+         "empty":["empty"]
        }
     },
-      "bases_l":{
-       "characters": {
-         "Na⁺ OH⁻":["soude"],
-         "K⁺ OH⁻":["potasse"],
-         "CaOH⁺ OH⁻":["chaux"]
-       }
-    }
-  }}}}
+  }}}
